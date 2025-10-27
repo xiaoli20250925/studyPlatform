@@ -1,0 +1,13 @@
+# robots.txt for n8n Tutorial Hub
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /dashboard
+Disallow: /api/
+Disallow: /login
+
+# Sitemap
+Sitemap: https://your-domain.vercel.app/sitemap.xml
